@@ -1,0 +1,173 @@
+{
+  "_demoNotice": "DEMONSTRATION DATA ONLY — Approximate coordinates near MNNIT Allahabad for pilot testing. Not a verified physical survey. Replace using server/scripts/importCampusData.js once verified GeoJSON survey data is collected.",
+  "places": [
+    {
+      "seedKey": "place-main-gate",
+      "name": "MNNIT Main Gate (Demo)",
+      "description": "Demonstration campus main entry point.",
+      "code": "GATE-1",
+      "type": "gate",
+      "isDemoCoordinate": true,
+      "isVerifiedSurvey": false,
+      "isSearchable": true,
+      "location": {
+        "type": "Point",
+        "coordinates": [81.8622, 25.4907]
+      },
+      "accessibility": {
+        "stepFreeEntrance": true,
+        "hasLift": false,
+        "accessibleToilet": false,
+        "doorWidthCm": 300,
+        "notes": "Demo gate entry with wide level pavement."
+      }
+    },
+    {
+      "seedKey": "place-admin-block",
+      "name": "Administrative Building (Demo)",
+      "description": "Demonstration administrative block node.",
+      "code": "ADMIN",
+      "type": "building",
+      "isDemoCoordinate": true,
+      "isVerifiedSurvey": false,
+      "isSearchable": true,
+      "location": {
+        "type": "Point",
+        "coordinates": [81.8635, 25.4918]
+      },
+      "accessibility": {
+        "stepFreeEntrance": true,
+        "hasLift": true,
+        "accessibleToilet": true,
+        "doorWidthCm": 120,
+        "notes": "East ramp and ground-floor lift access (demo data)."
+      }
+    },
+    {
+      "seedKey": "place-central-library",
+      "name": "Central Library (Demo)",
+      "description": "Demonstration central library node.",
+      "code": "LIB",
+      "type": "building",
+      "isDemoCoordinate": true,
+      "isVerifiedSurvey": false,
+      "isSearchable": true,
+      "location": {
+        "type": "Point",
+        "coordinates": [81.8648, 25.4922]
+      },
+      "accessibility": {
+        "stepFreeEntrance": true,
+        "hasLift": true,
+        "accessibleToilet": true,
+        "doorWidthCm": 115,
+        "notes": "Step-free side entrance near reading hall (demo data)."
+      }
+    },
+    {
+      "seedKey": "place-mp-hall",
+      "name": "MP Hall / Auditorium (Demo)",
+      "description": "Demonstration auditorium node.",
+      "code": "MPH",
+      "type": "building",
+      "isDemoCoordinate": true,
+      "isVerifiedSurvey": false,
+      "isSearchable": true,
+      "location": {
+        "type": "Point",
+        "coordinates": [81.8631, 25.4929]
+      },
+      "accessibility": {
+        "stepFreeEntrance": true,
+        "hasLift": false,
+        "accessibleToilet": true,
+        "doorWidthCm": 140,
+        "notes": "Ramp access on south side (demo data)."
+      }
+    },
+    {
+      "seedKey": "place-cse-dept",
+      "name": "Academic & CSED Block (Demo)",
+      "description": "Demonstration academic block node.",
+      "code": "CSED",
+      "type": "building",
+      "isDemoCoordinate": true,
+      "isVerifiedSurvey": false,
+      "isSearchable": true,
+      "location": {
+        "type": "Point",
+        "coordinates": [81.8654, 25.4932]
+      },
+      "accessibility": {
+        "stepFreeEntrance": true,
+        "hasLift": true,
+        "accessibleToilet": false,
+        "doorWidthCm": 110,
+        "notes": "Accessible via central lawn corridor (demo data)."
+      }
+    },
+    {
+      "seedKey": "place-health-centre",
+      "name": "Campus Health Centre (Demo)",
+      "description": "Demonstration campus health facility.",
+      "code": "MED",
+      "type": "facility",
+      "isDemoCoordinate": true,
+      "isVerifiedSurvey": false,
+      "isSearchable": true,
+      "location": {
+        "type": "Point",
+        "coordinates": [81.8617, 25.4924]
+      },
+      "accessibility": {
+        "stepFreeEntrance": true,
+        "hasLift": false,
+        "accessibleToilet": true,
+        "doorWidthCm": 120,
+        "notes": "Dedicated wheelchair ramp at front portico (demo data)."
+      }
+    },
+    {
+      "seedKey": "place-hostel-zone",
+      "name": "Hostel Avenue Entrance (Demo)",
+      "description": "Demonstration hostel zone entrance.",
+      "code": "HSTL",
+      "type": "hostel",
+      "isDemoCoordinate": true,
+      "isVerifiedSurvey": false,
+      "isSearchable": true,
+      "location": {
+        "type": "Point",
+        "coordinates": [81.8662, 25.4914]
+      },
+      "accessibility": {
+        "stepFreeEntrance": false,
+        "hasLift": false,
+        "accessibleToilet": false,
+        "doorWidthCm": 95,
+        "notes": "East approach currently has kerb steps (demo data)."
+      }
+    },
+    {
+      "seedKey": "place-junction-lawn",
+      "name": "Central Lawn Junction",
+      "description": "Demonstration campus pathway junction.",
+      "code": "JNC-1",
+      "type": "junction",
+      "isDemoCoordinate": true,
+      "isVerifiedSurvey": false,
+      "isSearchable": false,
+      "location": {
+        "type": "Point",
+        "coordinates": [81.8641, 25.4925]
+      },
+      "accessibility": {
+        "stepFreeEntrance": true,
+        "hasLift": false,
+        "accessibleToilet": false,
+        "doorWidthCm": null,
+        "notes": "Graph junction node."
+      }
+    }
+  ]
+}

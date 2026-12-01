@@ -1,0 +1,221 @@
+{
+  "_demoNotice": "DEMONSTRATION DATA ONLY — Sample campus pathways for MNNIT Allahabad pilot testing.",
+  "pathways": [
+    {
+      "name": "Main Gate Boulevard",
+      "fromCode": "GATE-1",
+      "toCode": "ADMIN",
+      "bidirectional": true,
+      "lengthM": 175,
+      "hasStairs": false,
+      "stairCount": 0,
+      "hasRamp": true,
+      "hasLift": false,
+      "slopePercent": 2.5,
+      "widthM": 2.8,
+      "surface": "paved_asphalt",
+      "type": "walkway",
+      "status": "open",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [81.8622, 25.4907],
+          [81.8629, 25.4913],
+          [81.8635, 25.4918]
+        ]
+      }
+    },
+    {
+      "name": "Admin Shortcut Steps",
+      "fromCode": "ADMIN",
+      "toCode": "LIB",
+      "bidirectional": true,
+      "lengthM": 135,
+      "hasStairs": true,
+      "stairCount": 12,
+      "hasRamp": false,
+      "hasLift": false,
+      "slopePercent": 8.0,
+      "widthM": 1.6,
+      "surface": "stone_steps",
+      "type": "steps",
+      "status": "open",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [81.8635, 25.4918],
+          [81.8642, 25.492],
+          [81.8648, 25.4922]
+        ]
+      }
+    },
+    {
+      "name": "Admin North Ramp Path",
+      "fromCode": "ADMIN",
+      "toCode": "JNC-1",
+      "bidirectional": true,
+      "lengthM": 105,
+      "hasStairs": false,
+      "stairCount": 0,
+      "hasRamp": true,
+      "hasLift": false,
+      "slopePercent": 4.2,
+      "widthM": 1.8,
+      "surface": "concrete_ramp",
+      "type": "ramp",
+      "status": "open",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [81.8635, 25.4918],
+          [81.8638, 25.4922],
+          [81.8641, 25.4925]
+        ]
+      }
+    },
+    {
+      "name": "Central Lawn East Walk",
+      "fromCode": "JNC-1",
+      "toCode": "LIB",
+      "bidirectional": true,
+      "lengthM": 85,
+      "hasStairs": false,
+      "stairCount": 0,
+      "hasRamp": true,
+      "hasLift": false,
+      "slopePercent": 3.0,
+      "widthM": 2.2,
+      "surface": "interlocking_tiles",
+      "type": "walkway",
+      "status": "open",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [81.8641, 25.4925],
+          [81.8645, 25.4924],
+          [81.8648, 25.4922]
+        ]
+      }
+    },
+    {
+      "name": "MP Hall Promenade",
+      "fromCode": "JNC-1",
+      "toCode": "MPH",
+      "bidirectional": true,
+      "lengthM": 115,
+      "hasStairs": false,
+      "stairCount": 0,
+      "hasRamp": true,
+      "hasLift": false,
+      "slopePercent": 3.5,
+      "widthM": 2.4,
+      "surface": "paved_concrete",
+      "type": "walkway",
+      "status": "open",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [81.8641, 25.4925],
+          [81.8636, 25.4927],
+          [81.8631, 25.4929]
+        ]
+      }
+    },
+    {
+      "name": "CSED Academic Corridor",
+      "fromCode": "JNC-1",
+      "toCode": "CSED",
+      "bidirectional": true,
+      "lengthM": 150,
+      "hasStairs": false,
+      "stairCount": 0,
+      "hasRamp": true,
+      "hasLift": false,
+      "slopePercent": 4.0,
+      "widthM": 2.0,
+      "surface": "paved_concrete",
+      "type": "walkway",
+      "status": "open",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [81.8641, 25.4925],
+          [81.8648, 25.4929],
+          [81.8654, 25.4932]
+        ]
+      }
+    },
+    {
+      "name": "West Avenue to Health Centre",
+      "fromCode": "GATE-1",
+      "toCode": "MED",
+      "bidirectional": true,
+      "lengthM": 195,
+      "hasStairs": false,
+      "stairCount": 0,
+      "hasRamp": true,
+      "hasLift": false,
+      "slopePercent": 3.8,
+      "widthM": 2.1,
+      "surface": "paved_asphalt",
+      "type": "walkway",
+      "status": "under_repair",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [81.8622, 25.4907],
+          [81.8619, 25.4915],
+          [81.8617, 25.4924]
+        ]
+      }
+    },
+    {
+      "name": "Health Centre to MP Hall Link",
+      "fromCode": "MED",
+      "toCode": "MPH",
+      "bidirectional": true,
+      "lengthM": 155,
+      "hasStairs": false,
+      "stairCount": 0,
+      "hasRamp": true,
+      "hasLift": false,
+      "slopePercent": 3.2,
+      "widthM": 2.0,
+      "surface": "paved_concrete",
+      "type": "walkway",
+      "status": "open",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [81.8617, 25.4924],
+          [81.8624, 25.4927],
+          [81.8631, 25.4929]
+        ]
+      }
+    },
+    {
+      "name": "Library to Hostel East Walkway",
+      "fromCode": "LIB",
+      "toCode": "HSTL",
+      "bidirectional": true,
+      "lengthM": 165,
+      "hasStairs": false,
+      "stairCount": 0,
+      "hasRamp": true,
+      "hasLift": false,
+      "slopePercent": 4.8,
+      "widthM": 1.4,
+      "surface": "concrete_paving",
+      "type": "walkway",
+      "status": "blocked",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [81.8648, 25.4922],
+          [81.8655, 25.4918],
+          [81.8662, 25.4914]
+        ]
+      }
+    }
+  ]
+}

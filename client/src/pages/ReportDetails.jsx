@@ -11,6 +11,7 @@ import { useAuth } from '../context/AuthContext';
 import { useReportDetails, useVoteReport } from '../hooks/useReports';
 import { formatLatLng, toLeafletLatLng } from '../utils/coordinates';
 import { formatDateTime, getCategoryLabel, REPORT_STATUS_META } from '../utils/formatters';
+import { resolveMediaUrl } from '../api/config';
 
 export default function ReportDetails() {
   const { id } = useParams();
@@ -83,7 +84,7 @@ export default function ReportDetails() {
             {report.photoUrl && (
               <div className="overflow-hidden rounded-xl border border-slate-200">
                 <img
-                  src={report.photoUrl}
+                  src={resolveMediaUrl(report.photoUrl)}
                   alt={`Submitted evidence for ${getCategoryLabel(report.category)}`}
                   className="max-h-96 w-full object-cover"
                 />
