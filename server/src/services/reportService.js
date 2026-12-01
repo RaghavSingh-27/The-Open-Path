@@ -251,7 +251,7 @@ export async function adminUpdateReportStatus(reportId, adminUser, { status, adm
   if (report.pathwayId) {
     if (status === 'verified') {
       await pathwayService.blockPathway(report.pathwayId, report._id);
-    } else if (status === 'resolved' || status === 'rejected') {
+    } else if (status === 'resolved' || status === 'rejected' || prevStatus === 'verified') {
       await pathwayService.reopenPathwayIfClear(report.pathwayId, report._id);
     }
   }

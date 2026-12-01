@@ -5,10 +5,12 @@ const coordsPairSchema = z
   .optional()
   .nullable();
 
+const emptyToUndefined = (val) => (val === '' || val === null ? undefined : val);
+
 export const routeRequestSchema = z
   .object({
-    fromId: z.string().trim().min(1).optional(),
-    toId: z.string().trim().min(1).optional(),
+    fromId: z.preprocess(emptyToUndefined, z.string().trim().min(1).optional()),
+    toId: z.preprocess(emptyToUndefined, z.string().trim().min(1).optional()),
     fromCoords: coordsPairSchema,
     toCoords: coordsPairSchema,
     profile: z
