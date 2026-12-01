@@ -1,0 +1,200 @@
+{
+  "_demoNotice": "Demonstration sample reports for development mock mode.",
+  "reports": [
+    {
+      "_id": "rep-101",
+      "category": "blocked_pathway",
+      "description": "Construction barriers and excavated trench completely block wheelchair access along the Library to Hostel East Walkway.",
+      "pathwayId": "path-library-hostel",
+      "pathwayName": "Library to Hostel East Walkway",
+      "placeId": "place-hostel-zone",
+      "placeName": "Hostel Avenue Entrance (Sample)",
+      "location": {
+        "type": "Point",
+        "coordinates": [81.8655, 25.4918]
+      },
+      "photoUrl": null,
+      "status": "verified",
+      "confirmCount": 5,
+      "disputeCount": 0,
+      "userVote": null,
+      "reporter": {
+        "_id": "user-demo-2",
+        "name": "Ananya Verma"
+      },
+      "adminNote": "Verified by campus maintenance. Walkway closed until cable work completes.",
+      "createdAt": "2026-11-24T09:30:00.000Z",
+      "resolvedAt": null,
+      "timeline": [
+        {
+          "action": "Report submitted",
+          "actor": "Ananya Verma",
+          "timestamp": "2026-11-24T09:30:00.000Z",
+          "note": "Submitted with location pinned near Library East."
+        },
+        {
+          "action": "Verified via community threshold",
+          "actor": "System",
+          "timestamp": "2026-11-24T13:15:00.000Z",
+          "note": "Net confirmations reached verification threshold; pathway marked blocked."
+        }
+      ]
+    },
+    {
+      "_id": "rep-102",
+      "category": "broken_ramp",
+      "description": "Concrete kerb edge at the bottom of the West Avenue ramp has chipped away, creating a 6 cm vertical lip.",
+      "pathwayId": "path-gate-health",
+      "pathwayName": "West Avenue to Health Centre",
+      "placeId": "place-health-centre",
+      "placeName": "Campus Health Centre (Sample)",
+      "location": {
+        "type": "Point",
+        "coordinates": [81.8619, 25.4915]
+      },
+      "photoUrl": null,
+      "status": "pending",
+      "confirmCount": 1,
+      "disputeCount": 0,
+      "userVote": null,
+      "reporter": {
+        "_id": "user-demo-1",
+        "name": "Demo Student"
+      },
+      "adminNote": "",
+      "createdAt": "2026-11-28T11:20:00.000Z",
+      "resolvedAt": null,
+      "timeline": [
+        {
+          "action": "Report submitted",
+          "actor": "Demo Student",
+          "timestamp": "2026-11-28T11:20:00.000Z",
+          "note": "Awaiting additional community confirmations."
+        }
+      ]
+    },
+    {
+      "_id": "rep-103",
+      "category": "narrow_pathway",
+      "description": "Parked bicycles along the CSED side entrance reduce clear walkway width below 0.9 metres during lecture hours.",
+      "pathwayId": "path-lawn-csed",
+      "pathwayName": "CSED Academic Corridor",
+      "placeId": "place-cse-dept",
+      "placeName": "Academic & CSED Block (Sample)",
+      "location": {
+        "type": "Point",
+        "coordinates": [81.8649, 25.493]
+      },
+      "photoUrl": null,
+      "status": "disputed",
+      "confirmCount": 1,
+      "disputeCount": 3,
+      "userVote": null,
+      "reporter": {
+        "_id": "user-demo-3",
+        "name": "Rohan Gupta"
+      },
+      "adminNote": "Security asked to monitor during morning peak hours.",
+      "createdAt": "2026-11-26T08:45:00.000Z",
+      "resolvedAt": null,
+      "timeline": [
+        {
+          "action": "Report submitted",
+          "actor": "Rohan Gupta",
+          "timestamp": "2026-11-26T08:45:00.000Z",
+          "note": "Reported temporary congestion."
+        },
+        {
+          "action": "Marked disputed",
+          "actor": "System",
+          "timestamp": "2026-11-26T16:10:00.000Z",
+          "note": "Multiple users reported pathway was clear later in the afternoon."
+        }
+      ]
+    },
+    {
+      "_id": "rep-104",
+      "category": "uneven_surface",
+      "description": "Loose interlocking paver blocks near Central Lawn Junction caused wheelchair caster snagging.",
+      "pathwayId": "path-lawn-library",
+      "pathwayName": "Central Lawn East Walk",
+      "placeId": "place-junction-lawn",
+      "placeName": "Central Lawn Junction",
+      "location": {
+        "type": "Point",
+        "coordinates": [81.8644, 25.4924]
+      },
+      "photoUrl": null,
+      "status": "resolved",
+      "confirmCount": 4,
+      "disputeCount": 0,
+      "userVote": null,
+      "reporter": {
+        "_id": "user-demo-2",
+        "name": "Ananya Verma"
+      },
+      "adminNote": "Pavers re-laid and compacted by estate office.",
+      "createdAt": "2026-11-15T10:00:00.000Z",
+      "resolvedAt": "2026-11-19T15:40:00.000Z",
+      "timeline": [
+        {
+          "action": "Report submitted",
+          "actor": "Ananya Verma",
+          "timestamp": "2026-11-15T10:00:00.000Z",
+          "note": "Loose paver stones flagged."
+        },
+        {
+          "action": "Verified by community",
+          "actor": "System",
+          "timestamp": "2026-11-15T17:00:00.000Z",
+          "note": "Pathway temporarily marked blocked."
+        },
+        {
+          "action": "Resolved by administrator",
+          "actor": "Campus Admin",
+          "timestamp": "2026-11-19T15:40:00.000Z",
+          "note": "Pavers re-laid and pathway reopened."
+        }
+      ]
+    },
+    {
+      "_id": "rep-105",
+      "category": "stairs",
+      "description": "Unmarked step threshold reported at Admin Shortcut Steps.",
+      "pathwayId": "path-admin-library-stairs",
+      "pathwayName": "Admin Shortcut Steps",
+      "placeId": "place-admin-block",
+      "placeName": "Administrative Building (Sample)",
+      "location": {
+        "type": "Point",
+        "coordinates": [81.8642, 25.492]
+      },
+      "photoUrl": null,
+      "status": "rejected",
+      "confirmCount": 0,
+      "disputeCount": 2,
+      "userVote": null,
+      "reporter": {
+        "_id": "user-demo-4",
+        "name": "Meera Nair"
+      },
+      "adminNote": "Staircase attributes are already recorded in the campus graph.",
+      "createdAt": "2026-11-20T14:15:00.000Z",
+      "resolvedAt": null,
+      "timeline": [
+        {
+          "action": "Report submitted",
+          "actor": "Meera Nair",
+          "timestamp": "2026-11-20T14:15:00.000Z",
+          "note": "Submitted duplicate stairs report."
+        },
+        {
+          "action": "Rejected by administrator",
+          "actor": "Campus Admin",
+          "timestamp": "2026-11-21T09:05:00.000Z",
+          "note": "Already mapped as hasStairs: true."
+        }
+      ]
+    }
+  ]
+}

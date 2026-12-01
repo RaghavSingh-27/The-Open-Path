@@ -1,0 +1,57 @@
+{
+  "_demoNotice": "Demonstration mock admin statistics.",
+  "summary": {
+    "totalReports": 5,
+    "pendingReports": 1,
+    "verifiedReports": 1,
+    "disputedReports": 1,
+    "resolvedReports": 1,
+    "rejectedReports": 1,
+    "averageResolutionHours": 101.7,
+    "totalPathways": 9,
+    "openPathways": 7,
+    "blockedPathways": 1,
+    "underRepairPathways": 1,
+    "totalPlaces": 8
+  },
+  "categoryBreakdown": [
+    { "category": "blocked_pathway", "label": "Blocked Pathway", "count": 1 },
+    { "category": "broken_ramp", "label": "Broken Ramp", "count": 1 },
+    { "category": "narrow_pathway", "label": "Narrow Pathway", "count": 1 },
+    { "category": "uneven_surface", "label": "Uneven Surface", "count": 1 },
+    { "category": "stairs", "label": "Stairs or Steps", "count": 1 }
+  ],
+  "statusDistribution": [
+    { "status": "pending", "label": "Pending", "count": 1 },
+    { "status": "verified", "label": "Verified", "count": 1 },
+    { "status": "disputed", "label": "Disputed", "count": 1 },
+    { "status": "resolved", "label": "Resolved", "count": 1 },
+    { "status": "rejected", "label": "Rejected", "count": 1 }
+  ],
+  "hotspots": [
+    {
+      "name": "Library to Hostel East Walkway",
+      "reportCount": 1,
+      "activeVerifiedCount": 1,
+      "status": "blocked"
+    },
+    {
+      "name": "West Avenue to Health Centre",
+      "reportCount": 1,
+      "activeVerifiedCount": 0,
+      "status": "under_repair"
+    },
+    {
+      "name": "CSED Academic Corridor",
+      "reportCount": 1,
+      "activeVerifiedCount": 0,
+      "status": "open"
+    },
+    {
+      "name": "Central Lawn East Walk",
+      "reportCount": 1,
+      "activeVerifiedCount": 0,
+      "status": "open"
+    }
+  ]
+}

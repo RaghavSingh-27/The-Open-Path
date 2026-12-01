@@ -1,0 +1,47 @@
+{
+  "_demoNotice": "Demonstration mock route responses matching backend contract.",
+  "foundExample": {
+    "found": true,
+    "isMockData": true,
+    "nodes": [
+      "place-main-gate",
+      "place-admin-block",
+      "place-junction-lawn",
+      "place-central-library"
+    ],
+    "edges": [
+      "path-gate-admin",
+      "path-admin-lawn-ramp",
+      "path-lawn-library"
+    ],
+    "geometry": [
+      [81.8622, 25.4907],
+      [81.8629, 25.4913],
+      [81.8635, 25.4918],
+      [81.8638, 25.4922],
+      [81.8641, 25.4925],
+      [81.8645, 25.4924],
+      [81.8648, 25.4922]
+    ],
+    "distanceM": 365,
+    "baselineDistanceM": 310,
+    "steps": [
+      "Start at MNNIT Main Gate (Sample) and follow Main Gate Boulevard (175 m, paved asphalt, 2.5% slope).",
+      "At Administrative Building (Sample), take the Admin North Ramp Path instead of the direct stone steps (105 m, 4.2% slope).",
+      "Continue east along Central Lawn East Walk (85 m, interlocking tiles, 3.0% slope) to reach Central Library (Sample)."
+    ],
+    "explanation": "This accessible route is 55 m longer than the unrestricted shortest path (310 m) because it avoids 12 stone steps on Admin Shortcut Steps and uses the concrete ramp via Central Lawn Junction."
+  },
+  "notFoundExample": {
+    "found": false,
+    "isMockData": true,
+    "reason": "No accessible route could be found for the selected preferences because the only connecting pathway to Hostel Avenue Entrance (Sample) is currently blocked by a verified community barrier report.",
+    "blockers": [
+      {
+        "pathwayId": "path-library-hostel",
+        "pathwayName": "Library to Hostel East Walkway",
+        "cause": "Verified barrier report (#rep-101): construction trench blocking pathway"
+      }
+    ]
+  }
+}

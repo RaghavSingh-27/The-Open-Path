@@ -1,0 +1,157 @@
+{
+  "_demoNotice": "Demonstration sample coordinates for MNNIT Allahabad pilot UI. Replace with verified campus survey GeoJSON from backend.",
+  "places": [
+    {
+      "_id": "place-main-gate",
+      "name": "MNNIT Main Gate (Sample)",
+      "code": "GATE-1",
+      "type": "gate",
+      "isDemoCoordinate": true,
+      "isSearchable": true,
+      "location": {
+        "type": "Point",
+        "coordinates": [81.8622, 25.4907]
+      },
+      "accessibility": {
+        "stepFreeEntrance": true,
+        "hasLift": false,
+        "accessibleToilet": false,
+        "doorWidthCm": 300,
+        "notes": "Sample demo gate entry with wide level pavement."
+      }
+    },
+    {
+      "_id": "place-admin-block",
+      "name": "Administrative Building (Sample)",
+      "code": "ADMIN",
+      "type": "building",
+      "isDemoCoordinate": true,
+      "isSearchable": true,
+      "location": {
+        "type": "Point",
+        "coordinates": [81.8635, 25.4918]
+      },
+      "accessibility": {
+        "stepFreeEntrance": true,
+        "hasLift": true,
+        "accessibleToilet": true,
+        "doorWidthCm": 120,
+        "notes": "East ramp and ground-floor lift access (sample data)."
+      }
+    },
+    {
+      "_id": "place-central-library",
+      "name": "Central Library (Sample)",
+      "code": "LIB",
+      "type": "building",
+      "isDemoCoordinate": true,
+      "isSearchable": true,
+      "location": {
+        "type": "Point",
+        "coordinates": [81.8648, 25.4922]
+      },
+      "accessibility": {
+        "stepFreeEntrance": true,
+        "hasLift": true,
+        "accessibleToilet": true,
+        "doorWidthCm": 115,
+        "notes": "Step-free side entrance near reading hall (sample data)."
+      }
+    },
+    {
+      "_id": "place-mp-hall",
+      "name": "MP Hall / Auditorium (Sample)",
+      "code": "MPH",
+      "type": "building",
+      "isDemoCoordinate": true,
+      "isSearchable": true,
+      "location": {
+        "type": "Point",
+        "coordinates": [81.8631, 25.4929]
+      },
+      "accessibility": {
+        "stepFreeEntrance": true,
+        "hasLift": false,
+        "accessibleToilet": true,
+        "doorWidthCm": 140,
+        "notes": "Ramp access on south side (sample data)."
+      }
+    },
+    {
+      "_id": "place-cse-dept",
+      "name": "Academic & CSED Block (Sample)",
+      "code": "CSED",
+      "type": "building",
+      "isDemoCoordinate": true,
+      "isSearchable": true,
+      "location": {
+        "type": "Point",
+        "coordinates": [81.8654, 25.4932]
+      },
+      "accessibility": {
+        "stepFreeEntrance": true,
+        "hasLift": true,
+        "accessibleToilet": false,
+        "doorWidthCm": 110,
+        "notes": "Accessible via central lawn corridor (sample data)."
+      }
+    },
+    {
+      "_id": "place-health-centre",
+      "name": "Campus Health Centre (Sample)",
+      "code": "MED",
+      "type": "facility",
+      "isDemoCoordinate": true,
+      "isSearchable": true,
+      "location": {
+        "type": "Point",
+        "coordinates": [81.8617, 25.4924]
+      },
+      "accessibility": {
+        "stepFreeEntrance": true,
+        "hasLift": false,
+        "accessibleToilet": true,
+        "doorWidthCm": 120,
+        "notes": "Dedicated wheelchair ramp at front portico (sample data)."
+      }
+    },
+    {
+      "_id": "place-hostel-zone",
+      "name": "Hostel Avenue Entrance (Sample)",
+      "code": "HSTL",
+      "type": "hostel",
+      "isDemoCoordinate": true,
+      "isSearchable": true,
+      "location": {
+        "type": "Point",
+        "coordinates": [81.8662, 25.4914]
+      },
+      "accessibility": {
+        "stepFreeEntrance": false,
+        "hasLift": false,
+        "accessibleToilet": false,
+        "doorWidthCm": 95,
+        "notes": "East approach currently has kerb steps (sample data)."
+      }
+    },
+    {
+      "_id": "place-junction-lawn",
+      "name": "Central Lawn Junction",
+      "code": "JNC-1",
+      "type": "junction",
+      "isDemoCoordinate": true,
+      "isSearchable": false,
+      "location": {
+        "type": "Point",
+        "coordinates": [81.8641, 25.4925]
+      },
+      "accessibility": {
+        "stepFreeEntrance": true,
+        "hasLift": false,
+        "accessibleToilet": false,
+        "doorWidthCm": null,
+        "notes": "Graph junction node."
+      }
+    }
+  ]
+}
