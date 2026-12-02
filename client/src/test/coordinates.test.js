@@ -8,6 +8,7 @@ import {
 } from '../utils/coordinates';
 import { loginSchema, registerSchema, validatePhotoFile } from '../utils/validators';
 import { formatDistance } from '../utils/formatters';
+import { resolveMediaUrl } from '../api/config';
 
 describe('Coordinate conversion utilities', () => {
   it('converts GeoJSON [lng, lat] to Leaflet [lat, lng]', () => {
@@ -64,5 +65,16 @@ describe('Validation schemas and photo checks', () => {
 
     const okImg = new File(['abc'], 'ramp.jpg', { type: 'image/jpeg' });
     expect(validatePhotoFile(okImg).valid).toBe(true);
+  });
+
+  it('resolves relative media URLs without breaking blob or http URLs', () => {
+    expect(resolveMediaUrl(null)).toBeNull();
+    expect(resolveMediaUrl('blob:http://localhost:5173/123')).toBe(
+      'blob:http://localhost:5173/123'
+    );
+    expect(resolveMediaUrl('https://example.com/photo.jpg')).toBe(
+      'https://example.com/photo.jpg'
+    );
+    expect(resolveMediaUrl('/uploads/sample.png')).toMatch(/\/uploads\/sample\.png$/);
   });
 });

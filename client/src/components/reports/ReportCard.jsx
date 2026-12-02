@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Calendar, MapPin, ThumbsDown, ThumbsUp } from 'lucide-react';
 import { formatDate, getCategoryLabel } from '../../utils/formatters';
+import { resolveMediaUrl } from '../../api/config';
 import { ReportStatusBadge } from '../common/StatusBadge';
 
 export function ReportCard({ report }) {
@@ -31,7 +32,7 @@ export function ReportCard({ report }) {
         {report.photoUrl && (
           <div className="mt-3 overflow-hidden rounded-xl border border-slate-200">
             <img
-              src={report.photoUrl}
+              src={resolveMediaUrl(report.photoUrl)}
               alt={`Barrier report: ${getCategoryLabel(report.category)}`}
               className="h-36 w-full object-cover"
             />

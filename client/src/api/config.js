@@ -12,3 +12,14 @@ export const AUTH_STORAGE_MODE =
 
 export const TOKEN_STORAGE_KEY = 'pathable_auth_token';
 export const USER_STORAGE_KEY = 'pathable_auth_user';
+
+export function resolveMediaUrl(url) {
+  if (!url) return null;
+  if (/^(https?:|blob:|data:)/i.test(url)) {
+    return url;
+  }
+  if (API_BASE_URL && url.startsWith('/')) {
+    return `${API_BASE_URL}${url}`;
+  }
+  return url;
+}
